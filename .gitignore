@@ -1,0 +1,39 @@
+# Arquivos compilados do Delphi
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.dcp
+*.so
+*.apk
+*.drc
+*.map
+*.dres
+*.rsm
+*.tds
+*.dsk
+
+# Arquivos de configurações locais da IDE
+*.identcache
+*.local
+*.stat
+*.tvsconfig
+*.~*
+
+# Diretórios de saída e histórico da IDE
+__history/
+__recovery/
+Win32/
+Win64/
+Android/
+Android64/
+iOSDevice32/
+iOSDevice64/
+iOSSimulator/
+OSX32/
+OSX64/
+Linux64/
+
+# Logs e outros
+*.log
